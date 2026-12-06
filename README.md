@@ -10,10 +10,13 @@ Official zero-runtime-dependency client for [GGScore](https://ggscore.net): fini
 ## Install
 
 ```bash
-npm install github:ggscore-org/javascript-client
+git clone https://github.com/ggscore-org/javascript-client.git
+cd javascript-client
+npm ci
+npm run build
 ```
 
-Node.js 20+ is required. The package includes TypeScript declarations and uses the built-in `fetch`. npm registry publication is pending `NPM_TOKEN` setup; `npm install ggscore-cs2` will be the registry command once that release is available.
+Node.js 20+ is required. The package includes TypeScript declarations and uses the built-in `fetch`. npm registry publication is pending `NPM_TOKEN` setup; `npm install ggscore-cs2` will be the install command once that release is available.
 
 ## Complete quickstart
 
