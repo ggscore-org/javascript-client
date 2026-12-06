@@ -1,0 +1,39 @@
+{
+  "name": "ggscore-cs2",
+  "version": "0.1.0",
+  "description": "Official JavaScript and TypeScript SDK for the GGScore CS2 Match Data API",
+  "keywords": ["cs2", "counter-strike-2", "esports-api", "cs2-api", "ggscore"],
+  "license": "MIT",
+  "author": "GGScore",
+  "homepage": "https://ggscore.net",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ggscore-org/javascript-client.git"
+  },
+  "bugs": "https://github.com/ggscore-org/javascript-client/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx --test test/*.test.ts",
+    "contract": "node scripts/check-openapi-contract.mjs",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build && npm test && npm run contract"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
