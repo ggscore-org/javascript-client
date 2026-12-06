@@ -2,8 +2,8 @@
 
 Official zero-runtime-dependency client for [GGScore](https://ggscore.net): finished Counter-Strike 2 matches, fixtures, maps, teams, events, and player box scores in REST JSON.
 
-- Website and free key: https://ggscore.net
-- API documentation: https://ggscore.net/docs
+- Website and free key: [ggscore.net](https://ggscore.net/developers?utm_source=github&utm_medium=referral&utm_campaign=javascript_sdk&utm_content=readme)
+- API documentation: [ggscore.net/docs](https://ggscore.net/docs?utm_source=github&utm_medium=referral&utm_campaign=javascript_sdk&utm_content=readme)
 - Source: https://github.com/ggscore-org/javascript-client
 - Python SDK: https://github.com/ggscore-org/python-client
 
